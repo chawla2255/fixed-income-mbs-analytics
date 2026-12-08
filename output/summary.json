@@ -1,0 +1,9 @@
+{
+ "curve_date": "12/08/2026",
+ "pmms_date": "12/3/2026",
+ "pmms30_pct": 7.21,
+ "ust10_par_pct": 5.010000000000001,
+ "primary_spread_bp": 219.99999999999991,
+ "bootstrap_reprice_error_bp": 3.469446951953614e-13,
+ "mbs_zspread_bp": 154.57970850692135
+}
